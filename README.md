@@ -80,6 +80,8 @@ console.log(map.getBearing(), map.getPitch());
 | `rotate` event | Fired when the bearing changes. |
 | `pitch` event | Fired when the pitch changes. |
 
+To save and restore the map view, including bearing and pitch, you can use [map-track-pos](https://github.com/utilmind/map-track-pos#leaflet-rotation). It supports `localStorage` and shareable URLs. [Live demo](https://map-track-pos.utilmind.com/?engine=leaflet2&rotate=1#50.45,30.52,12z,45b,25p).
+
 #### Rotation control
 
 The control is available as `L.Control.Rotate` or `L.control.rotate(options)`. Click it to reset bearing and pitch (`map.resetNorthPitch()`), drag it horizontally to rotate and vertically to change the pitch. The map option `rotateControl` adds it automatically.
